@@ -5,7 +5,6 @@
 Set-Alias vim nvim
 Set-Alias vi nvim
 Set-Alias ll Get-ChildItem
-function grep { rg @args }
 
 # Use Git for Windows' OpenSSH instead of Windows' built-in one, which can't
 # share connections (ControlMaster). scp/sftp too, so they reuse them.
